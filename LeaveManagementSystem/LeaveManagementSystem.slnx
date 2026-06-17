@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DataModel/DataModel.csproj" />
+  <Project Path="DTOs/DTOs.csproj" />
+  <Project Path="LeaveDbContext/LeaveDbContext.csproj" />
+  <Project Path="LeaveManagementSystem/LeaveManagementSystem.csproj" />
+  <Project Path="Services/Services.csproj" />
+</Solution>

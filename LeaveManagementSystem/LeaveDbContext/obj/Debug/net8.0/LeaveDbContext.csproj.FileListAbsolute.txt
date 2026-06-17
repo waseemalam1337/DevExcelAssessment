@@ -1,0 +1,17 @@
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\bin\Debug\net8.0\LeaveDbContext.deps.json
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\bin\Debug\net8.0\LeaveDbContext.runtimeconfig.json
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\bin\Debug\net8.0\LeaveDbContext.dll
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\bin\Debug\net8.0\LeaveDbContext.pdb
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\bin\Debug\net8.0\DataModel.dll
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\bin\Debug\net8.0\DataModel.pdb
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbContext.csproj.AssemblyReference.cache
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbContext.GeneratedMSBuildEditorConfig.editorconfig
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbContext.AssemblyInfoInputs.cache
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbContext.AssemblyInfo.cs
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbContext.csproj.CoreCompileInputs.cache
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbC.46F3E807.Up2Date
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbContext.dll
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\refint\LeaveDbContext.dll
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbContext.pdb
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\LeaveDbContext.genruntimeconfig.cache
+E:\New folder (9)\LeaveManagementSystem\LeaveDbContext\obj\Debug\net8.0\ref\LeaveDbContext.dll

@@ -1,0 +1,115 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LeaveManagementSystem</name>
+    </assembly>
+    <members>
+        <member name="T:LeaveManagementSystem.Controllers.EmployeeController">
+            <summary>
+            Manages employee records used for leave tracking.
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.EmployeeController.GetAll">
+            <summary>Gets all employees.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.EmployeeController.GetById(System.Int32)">
+            <summary>Gets an employee by id.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.EmployeeController.Create(DTOs.EmployeeDtos.CreateEmployeeDto)">
+            <summary>
+            Creates a new employee and seeds leave balances for all configured leave types.
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.EmployeeController.Update(System.Int32,DTOs.EmployeeDtos.UpdateEmployeeDto)">
+            <summary>Updates an existing employee.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.EmployeeController.Delete(System.Int32)">
+            <summary>Deletes an employee and related leave records.</summary>
+        </member>
+        <member name="T:LeaveManagementSystem.Controllers.LeaveBalancesController">
+            <summary>
+            Read leave balances per employee, with accrued leave synced on read.
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveBalancesController.GetByEmployeeId(System.Int32)">
+            <summary>Gets all leave balances for an employee.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveBalancesController.GetByEmployeeAndLeaveType(System.Int32,System.Int32)">
+            <summary>Gets a specific leave balance for an employee and leave type.</summary>
+        </member>
+        <member name="T:LeaveManagementSystem.Controllers.LeaveRequestsController">
+            <summary>
+            Leave request workflow: submit, approve/reject, cancel, bulk actions, and CSV export.
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveRequestsController.GetAll(DTOs.LeaveRequestDtos.LeaveRequestFilterDto)">
+            <summary>
+            Lists leave requests with optional filters (status, leave type, date range) and sorting.
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveRequestsController.GetPending">
+            <summary>Lists pending leave requests awaiting approval.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveRequestsController.CalculateDays(DTOs.LeaveRequestDtos.CalculateLeaveDaysDto)">
+            <summary>
+            Calculates working days for a date range (weekends excluded).
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveRequestsController.Export(DTOs.LeaveRequestDtos.LeaveRequestFilterDto)">
+            <summary>Downloads leave request history as CSV.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveRequestsController.GetById(System.Int32)">
+            <summary>Gets a leave request by id.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveRequestsController.Create(DTOs.LeaveRequestDtos.CreateLeaveRequestDto)">
+            <summary>
+            Submits a new leave request. Days are auto-calculated when DaysRequested is omitted.
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveRequestsController.BulkApprove(DTOs.LeaveRequestDtos.BulkLeaveRequestIdsDto)">
+            <summary>Approves multiple pending leave requests in one operation.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveRequestsController.BulkReject(DTOs.LeaveRequestDtos.BulkRejectLeaveRequestDto)">
+            <summary>Rejects multiple leave requests with a shared rejection reason.</summary>
+        </member>
+        <member name="T:LeaveManagementSystem.Controllers.LeaveTypeController">
+            <summary>
+            HR leave type configuration (name, default days, accrual settings).
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveTypeController.GetAll">
+            <summary>Lists all configured leave types.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveTypeController.GetById(System.Int32)">
+            <summary>Gets a leave type by id.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveTypeController.Create(DTOs.LeaveTypeDtos.CreateLeaveTypeDto)">
+            <summary>Creates a leave type and seeds balances for all existing employees.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveTypeController.Update(System.Int32,DTOs.LeaveTypeDtos.UpdateLeaveTypeDto)">
+            <summary>Updates an existing leave type.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.LeaveTypeController.Delete(System.Int32)">
+            <summary>Deletes a leave type when it is not linked to balances or requests.</summary>
+        </member>
+        <member name="T:LeaveManagementSystem.Controllers.SettlementsController">
+            <summary>
+            Manual leave balance adjustments and settlement history.
+            </summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.SettlementsController.GetAll">
+            <summary>Lists all persisted leave settlements.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.SettlementsController.GetHistory">
+            <summary>In-memory settlement audit log (demo).</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.SettlementsController.GetById(System.Int32)">
+            <summary>Gets a settlement record by id.</summary>
+        </member>
+        <member name="M:LeaveManagementSystem.Controllers.SettlementsController.Create(DTOs.SettlementDtos.CreateSettlementDto)">
+            <summary>
+            Creates a manual balance adjustment (e.g. annual vacation reset).
+            </summary>
+        </member>
+    </members>
+</doc>
